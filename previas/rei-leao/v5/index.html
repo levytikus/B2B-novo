@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creche Escola Rei Leão</title>
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" sizes="64x64" href="img/icone-64.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icone-192.png">
+<link rel="apple-touch-icon" href="img/icone-180.png">
+<meta name="claude:search" content="Prévia de site da Creche Escola Rei Leão, com turmas do Berçário ao 5º ano, programas, rotina do dia, galeria de fotos, perguntas dos pais e contato das duas unidades. Página única de escola infantil nas cores azul, vermelho, amarelo e branco.">
+<meta name="description" content="Creche Escola Rei Leão: do Berçário ao 5º ano, integral e parcial. Unidades na Rua Cairo, 376 (Senador Camará) e na Rua Rio da Prata, 331 (Bangu), no Rio de Janeiro.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Creche Escola Rei Leão">
+<meta property="og:title" content="Creche Escola Rei Leão">
+<meta property="og:description" content="Creche Escola Rei Leão: do Berçário ao 5º ano, integral e parcial. Unidades na Rua Cairo, 376 (Senador Camará) e na Rua Rio da Prata, 331 (Bangu), no Rio de Janeiro.">
+<meta property="og:url" content="https://sites.business2brothers.com/previas/rei-leao/v5/">
+<meta property="og:image" content="https://sites.business2brothers.com/previas/rei-leao/v5/capa-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+/* v5: estrutura inspirada num site de creche de bairro (azul cheio, botões laranja, Montserrat), com marca, fotos e textos da Rei Leão. */
+@font-face{font-family:'Montserrat';src:url(fonts/montserrat.woff2) format('woff2');font-weight:200 900;font-display:swap}
+:root{--blue:#0a49ad;--blue-2:#083b8d;--navy:#1b2a6b;--ink:#1b2a6b;--orange:#d47200;--orange-t:#b95d00;--pale:#eef9fd;--bg:#fff;--text:#3b4256;--line:#dfe6ef;--focus:#0a49ad;
+--display:'Montserrat',system-ui,sans-serif;--body:'Montserrat',system-ui,sans-serif;--btn-r:999px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--text);background:var(--bg);font-size:16px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--display);color:var(--ink);margin:0;line-height:1.1}
+p{margin:0}ul,ol{margin:0;padding:0;list-style:none}svg{display:block}button{font:inherit;color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding-inline:24px}
+section[id]{scroll-margin-top:86px}[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:8px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--display);font-weight:600;font-size:.96rem;line-height:1.2;padding:10px 18px;border-radius:var(--btn-r,10px);border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .18s ease,color .18s ease,border-color .18s ease,transform .18s ease}
+.btn svg{width:17px;height:17px;flex:none}.btn:hover{transform:translateY(-1px)}
+.lk{display:inline-flex;align-items:center;gap:6px;font-weight:700;padding-block:9px}.foot nav a{display:inline-block;padding-block:10px}.lk svg{width:15px;height:15px;transition:transform .18s ease}.lk:hover svg{transform:translateX(3px)}
+.head{position:sticky;top:0;z-index:30;background:#fff}
+.head .wrap{display:flex;align-items:center;gap:22px;padding-block:10px;position:relative}
+.brand{flex:none}.brand img{height:62px;width:auto}
+.menu{display:flex;gap:2px;margin-inline:auto}
+.menu a{font-weight:700;font-size:.92rem;color:var(--ink);padding:8px 10px;border-radius:8px;white-space:nowrap}
+.head-cta{display:flex;align-items:center;gap:12px;flex:none}
+.burger{display:none;width:42px;height:42px;border-radius:10px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;place-items:center}.burger svg{width:20px;height:20px}
+.form{display:grid;gap:14px}
+.form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:grid;gap:6px;font-weight:700;color:var(--ink);font-size:.88rem}
+.form input,.form select,.form textarea{font:500 1rem var(--body);color:var(--ink);background:var(--f-bg,#fff);border:1.5px solid var(--line);border-radius:var(--f-r,10px);padding:11px 13px;width:100%;min-width:0;transition:border-color .18s ease}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--focus)}
+.form textarea{min-height:104px;resize:vertical}
+.form .err{color:#b5121b;font-weight:700;font-size:.9rem;min-height:1.2em}
+.ready{background:var(--ready-bg,#eef4ff);border-radius:12px;padding:16px;display:grid;gap:10px}
+.ready strong{font-family:var(--display);color:var(--ink)}
+.ready pre{white-space:pre-wrap;font:500 .95rem/1.5 var(--body);color:var(--ink);margin:0}
+.ready small{font-size:.82rem}.ready .acts{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.faq details{border-bottom:1.5px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:17px 0;font-family:var(--display);font-weight:600;color:var(--ink);font-size:1.06rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;font-family:var(--body);font-weight:400;font-size:1.5rem;line-height:1;color:var(--faq-mark,var(--ink));transition:transform .2s ease}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 40px 18px 0;font-size:.97rem}
+.lb{position:fixed;inset:0;background:rgba(14,26,70,.9);z-index:60;display:grid;place-items:center;padding:20px}
+.lb figure{margin:0;background:#fff;border-radius:16px;padding:10px;max-width:min(820px,100%);width:100%;position:relative}
+.lb img{width:100%;border-radius:10px;max-height:72vh;object-fit:contain}
+.lb figcaption{text-align:center;font-family:var(--display);font-weight:600;color:var(--ink);padding-top:10px}
+.lb button{position:absolute;width:40px;height:40px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:1.3rem;cursor:pointer;display:grid;place-items:center;box-shadow:0 4px 14px rgba(14,26,70,.3)}
+.lb .prev{left:-12px;top:50%;transform:translateY(-50%)}.lb .next{right:-12px;top:50%;transform:translateY(-50%)}.lb .x{top:-14px;right:-12px;font-size:1rem;font-weight:800}
+.zoom{padding:0;border:0;background:none;cursor:zoom-in;display:block;width:100%;overflow:hidden}
+.zoom img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}.zoom:hover img{transform:scale(1.04)}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}.rv.in{opacity:1;transform:none}
+.b2b{background:#0e1a46;text-align:center;padding:12px 20px;font-size:.82rem;color:rgba(255,255,255,.78)}
+.b2b a{color:#fff;font-weight:700;text-decoration:underline dotted rgba(255,255,255,.5);text-underline-offset:4px;display:inline-block;padding:9px 2px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media(max-width:1000px){
+.menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:8px 24px 16px;box-shadow:0 14px 24px rgba(19,35,91,.12)}
+.menu.open{display:flex}.menu a{padding:11px 4px;font-size:1rem}.burger{display:grid}.head-cta{margin-left:auto}.brand img{height:54px}}
+@media(max-width:600px){.wrap{padding-inline:18px}.brand img{height:46px}.head-cta .btn{display:none}.form .row{grid-template-columns:1fr}.faq details p{padding-right:0}.lb .prev{left:4px}.lb .next{right:4px}.lb .x{right:4px}}
+body{font-size:15px;line-height:1.75}
+.wrap{max-width:1120px}
+.btn{font-weight:800;font-size:.94rem;padding:12px 30px}
+.btn-main{background:var(--orange);color:#fff;transition:transform .25s ease-out,background-color .25s ease-out}.btn-main:hover{background:#b95d00;transform:none}
+.btn-navy:hover{background:var(--navy)}
+@keyframes mexe{0%,5%{opacity:0}0%,100%{transform:rotate(0)}10%{transform:rotate(2deg);opacity:1}20%,40%,60%{transform:rotate(-4deg)}30%,50%,70%{transform:rotate(4deg)}80%{transform:rotate(-2deg)}90%{transform:rotate(2deg)}}
+.mexe{animation:mexe 1s .5s both}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(18,195,65,.9)}70%{box-shadow:0 0 0 20px rgba(18,195,65,0)}100%{box-shadow:0 0 0 0 rgba(18,195,65,0)}}
+.rv{transform:none;opacity:.35;transition:opacity .8s ease}
+.head .wrap{min-height:86px}.brand img{height:70px}@media(max-width:1000px){.head .wrap{min-height:70px}.brand img{height:52px}}@media(max-width:600px){.brand img{height:46px}}.head{box-shadow:0 1px 0 rgba(27,42,107,.06)}
+.menu{gap:8px}.menu a{font-weight:400;font-size:.9rem;color:var(--navy)}.menu a:hover{color:var(--orange-t)}
+@media(min-width:1001px) and (max-width:1180px){.head .wrap{gap:12px}.brand img{height:54px}.menu{gap:0}.menu a{padding-inline:8px;font-size:.86rem}.head-cta .btn{padding-inline:20px}}
+h2{font-weight:800;color:var(--navy);letter-spacing:-.01em}
+.sec{padding-block:90px}
+@media(max-width:600px){.sec{padding-block:58px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="arrow" viewBox="0 0 16 16"><path d="M3 8H13M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10H21M8 3V7M16 3V7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="tel" viewBox="0 0 24 24"><path d="M6 3h4l2 5-2.5 1.6a11 11 0 0 0 4.9 4.9L16 12l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9" r="2.4" fill="currentColor"/></symbol>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.5c0 3.5 2.5 6.500 6 6.800l1-1.500-1.700-.8-.8.8c-1.300-.5-2.500-1.800-2.900-3.200l.8-.8L10.600 8Z" fill="currentColor"/></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><rect x="3.500" y="3.500" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="7" r="1.200" fill="currentColor"/></symbol>
+<symbol id="hora" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3.500 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="menu-i" viewBox="0 0 24 24"><path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"/></symbol>
+</defs></svg>
+<header class="head"><div class="wrap">
+<a class="brand" href="#inicio"><img src="img/logo-rei-leao-banner.webp" alt="Creche Escola Rei Leão" width="1400" height="323"></a>
+<nav class="menu" id="menu" aria-label="Menu principal"><a href="#sobre">Quem Somos</a><a href="#dia">Atividades</a><a href="#turmas">Turmas e Turnos</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
+<div class="head-cta"><a class="btn btn-main" href="https://wa.me/5521971035209?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20visita%20na%20Creche%20Escola%20Rei%20Le%C3%A3o." target="_blank" rel="noopener">Marque sua Visita!</a><button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#menu-i"/></svg></button></div>
+</div></header>
+
+<main>
+<style>
+.hero{background:linear-gradient(90deg,#fff 0%,#fff 24%,#cdd9f0 48%,#5f86cc 68%,#1f58b6 84%,var(--blue) 100%);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(180deg,rgba(255,255,255,0),rgba(255,255,255,.55))}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:10px;align-items:end;min-height:620px;position:relative;z-index:1}
+.hero .txt{align-self:center;padding-block:50px 150px}
+.hero h1{font-weight:800;color:var(--navy);line-height:1.3;font-size:clamp(1.35rem,6vw,2.5rem)}
+.hero h1 b{display:block;font-weight:800;font-size:1.12em}@media(min-width:901px){.hero h1 b{white-space:nowrap}}
+.hero p{font-size:1.2rem;color:var(--navy);margin:10px 0 34px;max-width:380px;line-height:1.85}
+.hero .foto{position:relative;justify-self:end;width:min(100%,560px);align-self:end;margin-bottom:-6px}
+.hero .foto::before{content:"";position:absolute;left:8%;right:8%;top:6%;bottom:0;border-radius:240px 240px 0 0;background:rgba(255,255,255,.16)}
+.hero .foto img{position:relative;width:100%;height:auto;filter:drop-shadow(0 18px 26px rgba(6,32,84,.28))}
+@media(max-width:900px){.hero{background:linear-gradient(180deg,#fff 0%,#fff 34%,#a9bfe6 62%,var(--blue) 100%)}.hero .wrap{grid-template-columns:1fr;min-height:0;gap:0}.hero .txt{padding-block:36px 26px}.hero .foto{justify-self:center;width:min(92%,380px);padding-bottom:64px}.hero p br{display:none}.hero .foto::before{bottom:64px}}
+</style>
+<section class="hero" id="inicio"><div class="wrap">
+<div class="txt"><h1><b>Creche Escola Rei Leão</b>Cuidando do hoje,<br>inspirando o amanhã</h1><p>Acolhimento e cuidado com seu filho <br>do Berçário ao 5º ano.</p><a class="btn btn-main mexe" href="https://wa.me/5521971035209?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20visita%20na%20Creche%20Escola%20Rei%20Le%C3%A3o." target="_blank" rel="noopener">Quero Visitar!</a></div>
+<div class="foto"><img src="img/recorte-menino.webp" alt="Menino sorrindo com as mãos pintadas de tinta" width="789" height="688"></div>
+</div></section>
+
+<style>
+.nums{position:relative;z-index:2;margin-top:-86px;padding-bottom:26px}
+.nums .cx{background:#f8feff;border:1px solid #cfdbe8;border-bottom-width:2px;border-radius:8px;padding:38px 30px 46px;text-align:center}
+.nums h2{font-size:1.75rem}.nums .sub{margin:10px auto 30px;max-width:520px}
+.nums ul{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.nums b{display:block;font-weight:800;font-size:clamp(2.2rem,4.4vw,3.3rem);color:var(--navy);line-height:1.1;margin-bottom:22px;font-variant-numeric:tabular-nums}
+.nums span{font-size:.9rem}
+@media(max-width:700px){.nums{margin-top:-52px}.nums .cx{padding:26px 16px 30px}.nums ul{grid-template-columns:1fr 1fr;row-gap:24px}.nums h2{font-size:1.35rem}}
+</style>
+<div class="nums"><div class="wrap"><div class="cx rv">
+<h2>Nossa Creche em Números</h2><p class="sub">Um pouco da Rei Leão para quem está chegando agora.</p>
+<ul><li><b data-n="2">2</b><span>Unidades</span></li><li><b data-n="5" data-s="º ano">5º ano</b><span>Do Berçário ao Fundamental</span></li><li><b data-n="4.4" data-c="1">4,4</b><span>Nota no Google, em 58 avaliações</span></li><li><b data-n="1700" data-de="1447" data-s="+">1.700+</b><span>Seguidores no Instagram</span></li></ul>
+</div></div></div>
+
+<style>
+.etapas{background:var(--blue);color:#fff;position:relative;padding-block:100px 110px}
+.etapas .wrap{position:relative}
+.etapas h2{color:#fff;font-size:clamp(1.5rem,2.6vw,1.9rem);max-width:520px;line-height:1.35}
+.etapas .sub{max-width:400px;margin:22px 0 44px;font-size:.9rem;font-weight:500}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:84px}
+.et{background:#fff;color:var(--blue);border-radius:10px;padding:48px 44px 40px;display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease}.et:hover{transform:translateY(-8px);box-shadow:0 22px 40px rgba(4,26,74,.35)}
+.et .ic{width:72px;height:72px;object-fit:contain;margin-bottom:22px;filter:drop-shadow(0 8px 10px rgba(27,42,107,.18));transition:transform .3s ease}.et:hover .ic{transform:rotate(-6deg) scale(1.08)}
+.et h3{font-size:.95rem;font-weight:700;color:var(--navy)}.et small{display:block;font-weight:600;color:var(--orange-t);font-size:.8rem;margin-top:4px}
+.et p{font-size:.92rem;line-height:1.85;margin:18px 0 22px}
+.et a{margin-top:auto;color:var(--orange-t);font-weight:700;font-size:.9rem;transition:color .25s ease;padding-block:9px;margin-bottom:-9px}.et a:hover{color:var(--navy)}
+@media(max-width:1000px){.tres{gap:24px}.et{padding:34px 26px 30px}}
+@media(max-width:760px){.tres{grid-template-columns:1fr;gap:16px}.etapas{padding-block:60px}.et{padding:28px 24px 26px}.et .ic{width:62px;height:62px;margin-bottom:20px}}
+</style>
+<section class="etapas" id="turmas"><div class="wrap">
+<h2 class="rv">Do Berçário ao 5º ano, uma nova etapa de desenvolvimento.</h2>
+<p class="sub rv">Grupos organizados por idade, com atividades e rotina pensadas para o ritmo de cada criança, em horário integral ou parcial.</p>
+<div class="tres rv">
+<article class="et"><img class="ic" src="img/icons/chocalho.webp" alt="" width="128" height="128" loading="lazy"><h3>Berçário</h3><small>0 a 1 ano</small><p>Colo, estímulos sensoriais e muito carinho nos primeiros passos.</p><a href="#contato">Saiba mais ›</a></article>
+<article class="et"><img class="ic" src="img/icons/ursinho.webp" alt="" width="128" height="128" loading="lazy"><h3>Maternal I e II</h3><small>2 e 3 anos</small><p>Descobertas, primeiras palavras, música, arte e a alegria de fazer amigos.</p><a href="#contato">Saiba mais ›</a></article>
+<article class="et"><img class="ic" src="img/icons/mochila.webp" alt="" width="128" height="128" loading="lazy"><h3>Pré-escola e Fundamental</h3><small>4 anos ao 5º ano</small><p>Histórias, letras e números em projetos cheios de curiosidade.</p><a href="#contato">Saiba mais ›</a></article>
+</div></div></section>
+
+<style>
+.sobre{overflow:hidden}
+.sobre .wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.sobre h2{font-size:clamp(2rem,4.4vw,3.3rem);line-height:1.22;max-width:520px}
+.sobre p{margin-top:56px;max-width:520px;font-size:.95rem;line-height:2}
+.sobre p em{font-style:normal;color:var(--orange-t);font-weight:600}
+.sobre .ft{margin-right:calc((100vw - min(1120px,100vw - 48px))/-2 - 24px)}
+.sobre .ft img{width:100%;aspect-ratio:16/9.400;object-fit:cover;border-radius:18px 0 0 18px}
+@media(max-width:900px){.sobre .wrap{grid-template-columns:1fr;gap:30px}.sobre p{margin-top:24px}.sobre .ft{margin-right:0}.sobre .ft img{border-radius:16px}}
+</style>
+<section class="sec sobre" id="sobre"><div class="wrap">
+<div class="rv"><h2>Boas-vindas à nossa creche.</h2><p>Oferecemos um ambiente carinhoso e acolhedor, onde as crianças desenvolvem o amor pelo aprendizado para a vida toda. Nossos programas valorizam a criatividade, a curiosidade e a confiança por meio da educação baseada no brincar. <em>Onde pequenas mentes florescem!</em></p></div>
+<div class="ft rv"><img src="img/boas-vindas.jpg" alt="Crianças sorrindo montando blocos no tapete" width="1100" height="825" loading="lazy"></div>
+</div></section>
+
+<style>
+.padrao{background-color:var(--pale);background-image:radial-gradient(circle at 0 0,rgba(255,255,255,.75) 0 99px,transparent 100px),radial-gradient(circle at 100% 100%,rgba(255,255,255,.75) 0 99px,transparent 100px);background-size:200px 200px}
+.fala .wrap{display:grid;grid-template-columns:300px 1fr;gap:100px;align-items:center;max-width:860px;padding-block:120px}
+.fala img{width:300px;height:300px;object-fit:cover;border-radius:44px}
+.fala svg{width:34px;color:var(--navy);margin-bottom:10px}
+.fala blockquote{margin:0;font-size:1.3rem;line-height:1.85;color:var(--navy);font-weight:500}
+.fala b{display:block;margin-top:34px;font-size:1.2rem;color:var(--navy);font-weight:700}.fala span{font-size:1.15rem;color:var(--navy)}
+@media(max-width:800px){.fala .wrap{grid-template-columns:1fr;gap:30px;padding-block:60px}.fala img{width:200px;height:200px;border-radius:32px}.fala blockquote{font-size:1.1rem}}
+</style>
+<section class="fala padrao"><div class="wrap">
+<img class="rv" src="img/galeria-musica.jpg" alt="Professora em roda de música com as crianças" width="960" height="720" loading="lazy">
+<div class="rv"><svg viewBox="0 0 40 30" aria-hidden="true"><path d="M2 2h14v10c0 8-4 14-12 16v-6c3-1 5-4 5-8H2ZM22 2h14v10c0 8-4 14-12 16v-6c3-1 5-4 5-8h-7Z" fill="currentColor"/></svg>
+<blockquote>Crianças felizes, futuros brilhantes! Vamos adorar receber você e seu filho na família Rei Leão.</blockquote><b>Equipe Rei Leão</b><span>Creche Escola Rei Leão</span></div>
+</div></section>
+
+<style>
+.dia{padding-block:40px 90px;margin-top:-60px}
+.bloco{background:var(--blue);color:#fff;border-radius:8px;display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center;padding:56px 44px 56px 110px}
+.bloco h2{color:#fff;font-size:1.9rem}.bloco p{margin-top:28px;font-size:.88rem;line-height:2;font-weight:500}
+.car{position:relative;border-radius:6px;overflow:hidden}
+.car .tr{display:flex;transition:transform .8s cubic-bezier(.4,0,.2,1)}
+.car .zoom{flex:0 0 100%;min-width:0}.car .zoom img{aspect-ratio:16/13}
+.car .s{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:5px;border:0;background:#fff;color:var(--navy);font-size:1.1rem;font-weight:700;cursor:pointer;display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.car .s.p{left:10px}.car .s.n{right:10px}
+.car span{position:absolute;left:12px;bottom:12px;background:rgba(27,42,107,.86);color:#fff;font-weight:600;font-size:.82rem;padding:5px 12px;border-radius:5px}
+.horas{margin-top:70px;padding-top:56px;border-top:1px solid var(--line);text-align:center}
+.horas h2{font-size:1.9rem;margin-bottom:34px}
+.horas ol{display:grid;grid-template-columns:repeat(8,1fr);gap:10px}
+.horas li{font-size:.86rem;font-weight:500;color:var(--navy);line-height:1.4}.horas b{display:block;font-weight:800;font-size:1.3rem;color:var(--blue);margin-bottom:4px}
+@media(max-width:900px){.bloco{grid-template-columns:1fr;gap:30px;padding:36px 26px}.horas ol{grid-template-columns:repeat(4,1fr);row-gap:26px}}
+@media(max-width:600px){.dia{margin-top:-30px;padding-bottom:56px}.bloco{padding:30px 18px}.bloco h2,.horas h2{font-size:1.5rem}.horas{margin-top:44px;padding-top:40px}.horas ol{grid-template-columns:1fr 1fr}}
+</style>
+<section class="dia" id="dia"><div class="wrap">
+<div class="bloco rv">
+<div><h2>Nosso Dia a Dia</h2><p>Cada atividade tem um objetivo: despertar a curiosidade, estimular a fala, o movimento e o convívio com os amigos.</p><p>Brincar e Aprender, Arte e Música, Natureza e Movimento e Primeiras Letras e Números: jogos de encaixe, pintura, cantigas, horta, parquinho e contação de histórias fazem parte da rotina.</p></div>
+<div class="car" id="car"><div class="tr" id="car-tr">
+<button class="zoom" type="button" data-i="0" aria-label="Ampliar foto"><img src="img/galeria-pintura.jpg" alt="Crianças pintando um quadro" width="960" height="720" loading="lazy"></button>
+<button class="zoom" type="button" data-i="2" aria-label="Ampliar foto"><img src="img/galeria-horta.jpg" alt="Crianças regando a horta" width="960" height="720" loading="lazy"></button>
+<button class="zoom" type="button" data-i="1" aria-label="Ampliar foto"><img src="img/galeria-parquinho.jpg" alt="Menina descendo o escorregador" width="960" height="720" loading="lazy"></button>
+<button class="zoom" type="button" data-i="4" aria-label="Ampliar foto"><img src="img/galeria-lanche.jpg" alt="Crianças lanchando frutas" width="960" height="720" loading="lazy"></button>
+<button class="zoom" type="button" data-i="6" aria-label="Ampliar foto"><img src="img/galeria-festa.jpg" alt="Crianças dançando com fitas coloridas" width="960" height="720" loading="lazy"></button>
+</div><span id="car-leg">Hora da pintura</span>
+<button class="s p" type="button" id="c-prev" aria-label="Foto anterior">‹</button><button class="s n" type="button" id="c-next" aria-label="Próxima foto">›</button>
+</div></div>
+<div class="horas rv"><h2>Um Dia na Creche</h2>
+<ol><li><b>7h</b>Acolhida</li><li><b>8h30</b>Café da manhã</li><li><b>9h30</b>Atividades dirigidas</li><li><b>11h</b>Almoço</li><li><b>12h</b>Soneca e descanso</li><li><b>15h</b>Lanche da tarde</li><li><b>16h</b>Brincadeira livre</li><li><b>até 19h</b>Saída com as famílias</li></ol></div>
+</div></section>
+
+<style>
+.duv{padding-top:0}
+.duv .wrap>div:first-child{border-top:1px solid var(--line);padding-top:70px}
+.duv h2{font-size:1.9rem;margin-bottom:26px}
+.duv h3{font-size:.95rem;font-weight:700;color:var(--navy);margin:34px 0 22px;font-family:var(--body)}
+.duv p{font-size:.9rem;line-height:1.9}
+.duv ul{background:var(--blue);color:#fff;border-radius:8px;padding:38px 110px;margin-top:22px;font-size:.9rem;font-weight:500;line-height:2;list-style:disc}
+.duv .fim{text-align:center;margin-top:54px}.duv .fim .btn{font-size:1.05rem;padding:14px 52px}
+@media(max-width:700px){.duv ul{padding:24px 24px 24px 44px}.duv h2{font-size:1.5rem}.duv .wrap>div:first-child{padding-top:44px}}
+</style>
+<section class="sec duv" id="duvidas"><div class="wrap">
+<div class="rv"><h2>Dúvidas Frequentes</h2>
+<h3>Quais documentos são necessários para a matrícula?</h3><p>Na visita, a equipe confirma a lista completa. Para adiantar, separe:</p>
+<ul><li>Certidão de nascimento</li><li>Cartão de vacinas</li><li>Documento do responsável</li><li>Comprovante de residência do responsável</li><li>Duas fotos 3x4</li></ul>
+<h3>Como funciona o período de adaptação?</h3><p>A criança chega aos poucos, com horários curtos nos primeiros dias, acompanhada por alguém da família quando necessário. Aumentamos o tempo conforme ela se sente segura.</p>
+<h3>A creche oferece alimentação?</h3><p>Sim. O cardápio inclui café da manhã, almoço e lanche da tarde, com atenção a alergias e restrições alimentares informadas na matrícula.</p>
+<h3>Como acompanho o dia do meu filho?</h3><p>Você recebe um relato diário com alimentação, sono e atividades, além de reuniões periódicas com a professora da turma.</p>
+<h3>Posso visitar antes de decidir?</h3><p>Pode e deve. Agende uma visita e conheça as salas, o parquinho e a equipe com calma.</p></div>
+<div class="fim rv"><a class="btn btn-main mexe-v" href="https://wa.me/5521971035209?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20visita%20na%20Creche%20Escola%20Rei%20Le%C3%A3o." target="_blank" rel="noopener">Marcar Visita!</a></div>
+</div></section>
+
+<style>
+.visita{margin-top:90px}
+.visita .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:end;max-width:1000px}
+.visita .ft{align-self:end;margin-top:-90px}.visita .ft img{width:100%;height:auto;filter:drop-shadow(0 14px 22px rgba(6,32,84,.18))}
+.visita .tx{padding-block:44px 54px;max-width:440px}
+.visita h2{font-size:1.7rem}.visita .tx>p{margin:18px 0 18px;font-size:.92rem;line-height:1.9;padding-left:54px}.visita .tx>p i{display:block}
+.visita .form{padding-left:54px;gap:16px;max-width:400px}
+.visita .form label{font-weight:400;font-size:.72rem;color:var(--navy)}
+.visita .form input{border-radius:999px;border:1.5px solid #c8d6ea;padding:11px 18px;font-size:.92rem;background:#fff}
+.visita .form .btn{width:100%;justify-content:center;padding:14px}
+.visita .ready{border-radius:14px}
+.visita .unis{padding-left:54px;margin-top:22px;font-size:.84rem;line-height:1.9;color:var(--navy);max-width:440px}.visita .unis a{font-weight:700;color:var(--blue);padding-block:8px}.visita .unis .rota{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:800px){.visita{margin-top:40px}.visita .wrap{grid-template-columns:1fr;gap:0}.visita .ft{order:2;width:min(86%,330px);margin:0 auto}.visita .tx{padding-block:46px 30px}.visita .tx>p,.visita .form,.visita .unis{padding-left:0}}
+</style>
+<section class="visita padrao" id="contato"><div class="wrap">
+<div class="ft rv"><img src="img/recorte-menina.webp" alt="Menina sorrindo enquanto lê um livro ilustrado" width="800" height="750" loading="lazy"></div>
+<div class="tx rv"><h2>Marque uma visita com a gente!</h2>
+<p>Para você saber como colocar o seu filho na Rei Leão, entre em contato e marque uma visita. <i>Ficaremos felizes em receber você!</i></p>
+<form class="form" id="form" novalidate>
+<label for="f-nome">Nome<input id="f-nome" name="nome" type="text" autocomplete="name"></label>
+<label for="f-tel">Telefone ou WhatsApp<input id="f-tel" name="tel" type="tel" autocomplete="tel"></label>
+<input id="f-mail" type="hidden" value=""><input id="f-turma" type="hidden" value=""><input id="f-msg" type="hidden" value="">
+<div class="err" id="f-err" role="alert"></div>
+<button class="btn btn-main" type="submit">Enviar agora mesmo</button>
+<div class="ready" id="ready" hidden><strong>Mensagem pronta para enviar</strong><pre id="ready-txt"></pre>
+<div class="acts"><a class="btn btn-main" id="send-wa" href="https://wa.me/5521971035209?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20visita%20na%20Creche%20Escola%20Rei%20Le%C3%A3o." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Enviar pelo WhatsApp</a><button class="btn" type="button" id="copy" style="border-color:var(--navy);color:var(--navy)">Copiar</button><span id="copy-ok" style="font-weight:700"></span></div></div>
+</form>
+<p class="unis" style="margin-bottom:0"><b>Rua Cairo, 376</b>, Senador Camará<br><a href="https://wa.me/5521971035209?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20visita%20na%20Creche%20Escola%20Rei%20Le%C3%A3o." target="_blank" rel="noopener">(21) 97103-5209</a> · <a class="rota" href="https://www.google.com/maps/search/?api=1&amp;query=Creche+Escola+Rei+Le%C3%A3o+Rua+Cairo+376+Rio+de+Janeiro&amp;query_place_id=ChIJMzyuXtffmwARODqFZ8UGOG4" target="_blank" rel="noopener">Como chegar</a><br><b>Rua Rio da Prata, 331</b>, Bangu<br><a href="tel:+5521965951182">(21) 96595-1182</a> · <a class="rota" href="https://www.google.com/maps/search/?api=1&amp;query=Creche+Escola+Rei+Le%C3%A3o+Rua+Rio+da+Prata+331+Rio+de+Janeiro&amp;query_place_id=ChIJK5i7PcDfmwARecwW9Mo2ync" target="_blank" rel="noopener">Como chegar</a><br>Segunda a sexta, das 7h às 19h</p></div>
+</div></section>
+</main>
+
+<style>
+.foot .cols{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:50px;padding-block:66px 44px}
+.foot h4{font-size:.9rem;font-weight:700;color:var(--navy);margin-bottom:24px;font-family:var(--body)}
+.foot p{font-size:.86rem;line-height:2;color:var(--navy);max-width:230px}.foot p b{display:block}
+.soc{display:flex;gap:14px}.soc a{width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;transition:background .25s ease,transform .25s ease}.soc a:hover{background:var(--orange);transform:translateY(-2px)}.soc svg{width:19px;height:19px}
+.foot .fim{border-top:1px solid var(--line);padding-block:22px 26px;display:flex;align-items:center;gap:30px}.foot .fim img{height:44px;width:auto}.foot .copy{max-width:none;font-size:.76rem;color:var(--navy);line-height:1.8}
+.zap{position:fixed;right:28px;bottom:40px;z-index:40;width:60px;height:60px;border-radius:50%;background:#0e9a3b;color:#fff;display:grid;place-items:center;animation:pulso 3s infinite}
+.ck{position:fixed;left:50%;bottom:-200px;transform:translateX(-50%);z-index:45;width:min(960px,calc(100% - 28px));background:#fff;border-radius:8px;box-shadow:0 3px 17px rgba(0,0,0,.15);padding:18px 22px;display:flex;align-items:center;gap:18px;justify-content:space-between;font-size:.82rem;color:#333;transition:bottom .5s ease}.ck.on{bottom:22px}
+.ck button{flex:none;border:0;background:#0b6fdc;color:#fff;font:700 .82rem var(--body);padding:11px 20px;border-radius:4px;cursor:pointer}
+.zap svg{width:30px;height:30px}
+@media(max-width:760px){.b2b{text-align:left;padding-right:86px}}
+@media(max-width:760px){.foot .cols{grid-template-columns:1fr;gap:30px;padding-block:44px 30px}.foot .fim{flex-direction:column;align-items:flex-start;gap:12px;padding-bottom:90px}.zap{right:16px;bottom:20px;width:54px;height:54px}.ck{padding:12px 14px;gap:12px;font-size:.76rem;line-height:1.45}.ck button{padding:9px 14px}.ck.on{bottom:12px}}
+</style>
+<footer class="foot"><div class="wrap">
+<div class="cols">
+<div><h4>Creche Escola Rei Leão</h4><p>Um ambiente carinhoso, seguro e alegre para cada criança aprender brincando, do Berçário ao 5º ano.</p></div>
+<div><h4>Precisa de Ajuda?</h4><p>Fale com a gente<b><a href="https://wa.me/5521971035209?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20visita%20na%20Creche%20Escola%20Rei%20Le%C3%A3o." target="_blank" rel="noopener">(21) 97103-5209</a></b>Segunda a sexta, das 7h às 19h</p></div>
+<div><h4>Redes Sociais</h4><div class="soc"><a href="https://www.instagram.com/crecheescolareileao/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ig"/></svg></a><a href="https://wa.me/5521971035209?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20visita%20na%20Creche%20Escola%20Rei%20Le%C3%A3o." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg></a></div></div>
+</div>
+<div class="fim"><img src="img/logo-rei-leao-banner.webp" alt="" width="1400" height="323" loading="lazy"><p class="copy">© <span data-ano>2026</span> Creche Escola Rei Leão. Todos os direitos reservados. É proibida a reprodução total ou parcial deste material sem autorização expressa do autor.</p></div>
+</div>
+<div class="b2b">Prévia criada pela <a href="https://sites.business2brothers.com/" target="_blank" rel="noopener">Business 2 Brothers</a></div>
+</footer>
+<div class="ck" id="ck" role="region" aria-label="Aviso de cookies"><span>Utilizamos cookies para melhorar a sua experiência neste site.</span><button type="button" id="ck-ok">Ok, entendi</button></div>
+<a class="zap" href="https://wa.me/5521971035209?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20visita%20na%20Creche%20Escola%20Rei%20Le%C3%A3o." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg></a>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Foto ampliada"><figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption>
+<button class="prev" type="button" id="lb-prev" aria-label="Foto anterior">‹</button><button class="next" type="button" id="lb-next" aria-label="Próxima foto">›</button><button class="x" type="button" id="lb-x" aria-label="Fechar">✕</button></figure></div>
+<script>
+(function(){
+var car=document.getElementById('car'),tr=document.getElementById('car-tr'),leg=document.getElementById('car-leg'),n=['Hora da pintura','Cuidando da horta','Tarde no parquinho','Hora do lanche','Festa das cores'],i=0,t,calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function vai(k){i=(k+n.length)%n.length;tr.style.transform='translateX('+(-100*i)+'%)';leg.textContent=n[i]}
+function toca(){clearInterval(t);if(!calmo)t=setInterval(function(){vai(i+1)},4500)}
+document.getElementById('c-prev').addEventListener('click',function(){vai(i-1);toca()});document.getElementById('c-next').addEventListener('click',function(){vai(i+1);toca()});
+var x0=null;car.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+car.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(d)>40){vai(i+(d<0?1:-1));toca()}},{passive:true});
+car.addEventListener('mouseenter',function(){clearInterval(t)});car.addEventListener('mouseleave',toca);toca();
+/* números contam ao aparecer */
+var ns=[].slice.call(document.querySelectorAll('[data-n]'));
+function conta(el){var fim=+el.getAttribute('data-n'),de=+(el.getAttribute('data-de')||0),suf=el.getAttribute('data-s')||'',casas=+(el.getAttribute('data-c')||0),k=Math.pow(10,casas),dur=de?2600:1200,t0=null;function f(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/dur),v=Math.round((de+(fim-de)*(1-Math.pow(1-p,3)))*k)/k;el.textContent=v.toLocaleString('pt-BR',{minimumFractionDigits:casas,maximumFractionDigits:casas})+(p===1?suf:'');if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+if(!calmo&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){conta(e.target);o.unobserve(e.target)}})},{threshold:.6});ns.forEach(function(el){var c=+(el.getAttribute('data-c')||0);el.textContent=(+(el.getAttribute('data-de')||0)).toLocaleString('pt-BR',{minimumFractionDigits:c,maximumFractionDigits:c});o.observe(el)})}
+/* aviso de cookies */
+var ck=document.getElementById('ck'),visto=false;try{visto=localStorage.getItem('rl-ck')==='1'}catch(e){}
+if(visto)ck.remove();else setTimeout(function(){ck.classList.add('on')},900);
+document.getElementById('ck-ok').addEventListener('click',function(){ck.classList.remove('on');try{localStorage.setItem('rl-ck','1')}catch(e){}});
+})();
+</script>
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+var burger=$('#burger'),menu=$('#menu');
+if(burger&&menu){burger.addEventListener('click',function(){var o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o?'true':'false')});
+menu.addEventListener('click',function(e){if(e.target.tagName==='A'){menu.classList.remove('open');burger.setAttribute('aria-expanded','false')}})}
+var rv=$$('.rv');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px'});rv.forEach(function(el){io.observe(el)})}
+else rv.forEach(function(el){el.classList.add('in')});
+/* abas das turmas (quando existirem) */
+var tabs=$$('[data-tab]');
+tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(o){var on=o===t;o.setAttribute('aria-selected',on?'true':'false');var p=document.getElementById(o.getAttribute('data-tab'));if(p)p.hidden=!on})})});
+/* ampliar fotos */
+var fotos=[['img/galeria-pintura.jpg','Hora da pintura'],['img/galeria-parquinho.jpg','Tarde no parquinho'],['img/galeria-horta.jpg','Cuidando da horta'],['img/galeria-musica.jpg','Roda de música'],['img/galeria-lanche.jpg','Hora do lanche'],['img/boas-vindas.jpg','Brincando juntos'],['img/galeria-festa.jpg','Festa das cores']];
+var lb=$('#lb'),li=$('#lb-img'),lc=$('#lb-cap'),cur=0,last=null;
+function show(i){cur=(i+fotos.length)%fotos.length;li.src=fotos[cur][0];li.alt=fotos[cur][1];lc.textContent=fotos[cur][1]}
+function esconde(){lb.hidden=true;if(last)last.focus()}
+function fechar(){if(lb.hidden)return;var st=null;try{st=history.state}catch(e){}if(st&&st.rl==='foto'){history.back()}else{esconde()}}
+window.addEventListener('popstate',function(){if(!lb.hidden)esconde()});
+$$('[data-i]').forEach(function(b){b.addEventListener('click',function(){last=document.activeElement;show(+b.getAttribute('data-i'));lb.hidden=false;$('#lb-x').focus();try{history.pushState({rl:'foto'},'')}catch(e){}})});
+$$('[data-ano]').forEach(function(e){e.textContent=new Date().getFullYear()});
+$('#lb-prev').addEventListener('click',function(){show(cur-1)});$('#lb-next').addEventListener('click',function(){show(cur+1)});$('#lb-x').addEventListener('click',fechar);
+lb.addEventListener('click',function(e){if(e.target===lb)fechar()});
+document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')fechar();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+/* formulário monta a mensagem e abre o WhatsApp */
+var form=$('#form'),err=$('#f-err'),ready=$('#ready'),txt=$('#ready-txt');
+if(form)form.addEventListener('submit',function(e){e.preventDefault();
+var nome=$('#f-nome').value.trim(),tel=$('#f-tel').value.trim(),mail=$('#f-mail').value.trim(),turma=$('#f-turma').value,msg=$('#f-msg').value.trim();
+if(!nome){err.textContent='Escreva seu nome para continuarmos.';$('#f-nome').focus();ready.hidden=true;return}
+if(!tel&&!mail){err.textContent='Informe um telefone ou um e-mail para retornarmos o contato.';$('#f-tel').focus();ready.hidden=true;return}
+if(mail&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)){err.textContent='Confira o e-mail: parece faltar algo, como o @ ou o final do endereço.';$('#f-mail').focus();ready.hidden=true;return}
+err.textContent='';var l=['Olá! Sou '+nome+' e gostaria de conhecer a Creche Escola Rei Leão.'];
+if(turma)l.push('Turma de interesse: '+turma+'.');var uni=$('#f-uni');if(uni&&uni.value)l.push('Unidade de interesse: '+uni.value+'.');if(msg)l.push(msg);
+var c=[];if(tel)c.push('telefone '+tel);if(mail)c.push('e-mail '+mail);l.push('Podem falar comigo pelo '+c.join(' ou ')+'.');
+var t=l.join('\n');txt.textContent=t;$('#send-wa').href='https://wa.me/5521971035209?text='+encodeURIComponent(t);$('#copy-ok').textContent='';ready.hidden=false});
+if($('#copy'))$('#copy').addEventListener('click',function(){var ok=$('#copy-ok');
+function alt(){var r=document.createRange();r.selectNodeContents(txt);var s=window.getSelection();s.removeAllRanges();s.addRange(r);ok.textContent='Texto selecionado. Copie com Ctrl+C.'}
+try{navigator.clipboard.writeText(txt.textContent).then(function(){ok.textContent='Copiado!'},alt)}catch(e){alt()}});
+})();
+</script>
+<script src="/previas/visitas.js" defer></script>
+</body>
+</html>
