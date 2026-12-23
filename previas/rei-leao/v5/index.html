@@ -127,7 +127,7 @@ h2{font-weight:800;color:var(--navy);letter-spacing:-.01em}
 </style>
 <section class="hero" id="inicio"><div class="wrap">
 <div class="txt"><h1><b>Creche Escola Rei Leão</b>Cuidando do hoje,<br>inspirando o amanhã</h1><p>Acolhimento e cuidado com seu filho <br>do Berçário ao 5º ano.</p><a class="btn btn-main mexe" href="https://wa.me/5521971035209?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20visita%20na%20Creche%20Escola%20Rei%20Le%C3%A3o." target="_blank" rel="noopener">Quero Visitar!</a></div>
-<div class="foto"><img src="img/recorte-menino.webp" alt="Menina sorrindo com as mãos pintadas de tinta" width="1132" height="992"></div>
+<div class="foto"><img src="img/foto-pintura.jpg" alt="Menina sorrindo com as mãos pintadas de tinta" width="900" height="990"></div>
 </div></section>
 
 <style>
@@ -266,7 +266,7 @@ h2{font-weight:800;color:var(--navy);letter-spacing:-.01em}
 @media(max-width:800px){.visita{margin-top:40px}.visita .wrap{grid-template-columns:1fr;gap:0}.visita .ft{order:2;width:min(86%,330px);margin:0 auto}.visita .tx{padding-block:46px 30px}.visita .tx>p,.visita .form,.visita .unis{padding-left:0}}
 </style>
 <section class="visita padrao" id="contato"><div class="wrap">
-<div class="ft rv"><img src="img/recorte-menina.webp" alt="Menina lendo um livro ilustrado" width="1120" height="1250" loading="lazy"></div>
+<div class="ft rv"><img src="img/foto-leitura.jpg" alt="Menina lendo um livro ilustrado" width="800" height="880" loading="lazy"></div>
 <div class="tx rv"><h2>Marque uma visita com a gente!</h2>
 <p>Para você saber como colocar o seu filho na Rei Leão, entre em contato e marque uma visita. <i>Ficaremos felizes em receber você!</i></p>
 <form class="form" id="form" novalidate>
@@ -294,6 +294,20 @@ h2{font-weight:800;color:var(--navy);letter-spacing:-.01em}
 .zap svg{width:30px;height:30px}
 @media(max-width:760px){.b2b{text-align:left;padding-right:86px}}
 @media(max-width:760px){.foot .cols{grid-template-columns:1fr;gap:30px;padding-block:44px 30px}.foot .fim{flex-direction:column;align-items:flex-start;gap:12px;padding-bottom:90px}.zap{right:16px;bottom:20px;width:54px;height:54px}.ck{padding:12px 14px;gap:12px;font-size:.76rem;line-height:1.45}.ck button{padding:9px 14px}.ck.on{bottom:12px}}
+
+/* fotos inteiras em moldura */
+.hero .foto{margin:40px 0 118px;width:min(100%,440px);align-self:center}
+.hero .foto::before{content:none}
+.hero .foto img{display:block;border-radius:220px 220px 18px 18px;border:7px solid #fff;filter:none;box-shadow:0 22px 44px rgba(6,32,84,.30)}
+.visita .ft{margin:0;align-self:center}
+.visita .ft img{display:block;filter:none;border-radius:18px;border:6px solid #fff;box-shadow:0 16px 34px rgba(6,32,84,.16)}
+@media(max-width:900px){.hero .foto{margin:4px auto 82px;width:min(86%,360px)}}
+@media(max-width:800px){.visita .ft{width:min(84%,330px);margin:8px auto 40px}}
+/* botões finos */
+.btn{border-radius:8px;font-size:.9rem;padding:9px 20px}
+.duv .fim .btn{font-size:.92rem;padding:10px 26px}
+.visita .form .btn{width:auto;align-self:flex-start;justify-self:start;padding:10px 24px}
+.visita .form input{border-radius:8px}
 </style>
 <footer class="foot"><div class="wrap">
 <div class="cols">
@@ -305,7 +319,6 @@ h2{font-weight:800;color:var(--navy);letter-spacing:-.01em}
 </div>
 <div class="b2b">Prévia criada pela <a href="https://sites.business2brothers.com/" target="_blank" rel="noopener">Business 2 Brothers</a></div>
 </footer>
-<div class="ck" id="ck" role="region" aria-label="Aviso de cookies"><span>Utilizamos cookies para melhorar a sua experiência neste site.</span><button type="button" id="ck-ok">Ok, entendi</button></div>
 <a class="zap" href="https://wa.me/5521971035209?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20visita%20na%20Creche%20Escola%20Rei%20Le%C3%A3o." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg></a>
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Foto ampliada"><figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption>
 <button class="prev" type="button" id="lb-prev" aria-label="Foto anterior">‹</button><button class="next" type="button" id="lb-next" aria-label="Próxima foto">›</button><button class="x" type="button" id="lb-x" aria-label="Fechar">✕</button></figure></div>
@@ -320,12 +333,9 @@ car.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedT
 car.addEventListener('mouseenter',function(){clearInterval(t)});car.addEventListener('mouseleave',toca);toca();
 /* números contam ao aparecer */
 var ns=[].slice.call(document.querySelectorAll('[data-n]'));
-function conta(el){var fim=+el.getAttribute('data-n'),de=+(el.getAttribute('data-de')||0),suf=el.getAttribute('data-s')||'',casas=+(el.getAttribute('data-c')||0),k=Math.pow(10,casas),dur=de?2600:1200,t0=null;function f(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/dur),v=Math.round((de+(fim-de)*(1-Math.pow(1-p,3)))*k)/k;el.textContent=v.toLocaleString('pt-BR',{minimumFractionDigits:casas,maximumFractionDigits:casas})+(p===1?suf:'');if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+function conta(el){var fim=+el.getAttribute('data-n'),de=+(el.getAttribute('data-de')||0),suf=el.getAttribute('data-s')||'',casas=+(el.getAttribute('data-c')||0),k=Math.pow(10,casas),dur=de?2600:1200,t0=null;function f(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/dur),v=Math.round((de+(fim-de)*(1-Math.pow(1-p,3)))*k)/k;el.textContent=v.toLocaleString('pt-BR',{minimumFractionDigits:casas,maximumFractionDigits:casas})+suf;if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
 if(!calmo&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){conta(e.target);o.unobserve(e.target)}})},{threshold:.6});ns.forEach(function(el){var c=+(el.getAttribute('data-c')||0);el.textContent=(+(el.getAttribute('data-de')||0)).toLocaleString('pt-BR',{minimumFractionDigits:c,maximumFractionDigits:c});o.observe(el)})}
 /* aviso de cookies */
-var ck=document.getElementById('ck'),visto=false;try{visto=localStorage.getItem('rl-ck')==='1'}catch(e){}
-if(visto)ck.remove();else setTimeout(function(){ck.classList.add('on')},900);
-document.getElementById('ck-ok').addEventListener('click',function(){ck.classList.remove('on');try{localStorage.setItem('rl-ck','1')}catch(e){}});
 })();
 </script>
 <script>
