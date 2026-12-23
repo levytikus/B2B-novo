@@ -258,7 +258,7 @@ h2{font-size:clamp(1.9rem,3.4vw,2.7rem);font-weight:700;letter-spacing:-.02em}
 <div class="grid rv">
 <article><img src="img/icons/blocos.webp" alt="" width="120" height="120" loading="lazy"><h3>Brincar e Aprender</h3><p>Jogos de encaixe, blocos e faz de conta que trabalham a coordenação, a atenção e a imaginação.</p><small>Coordenação motora, faz de conta e raciocínio</small></article>
 <article><img src="img/icons/arte.webp" alt="" width="120" height="120" loading="lazy"><h3>Arte e Música</h3><p>Pintura, massinha, cantigas e instrumentos de percussão para a criança se expressar do seu jeito.</p><small>Pintura, cantigas e ritmo</small></article>
-<article><img src="img/icons/natureza.webp" alt="" width="120" height="120" loading="lazy"><h3>Natureza e Movimento</h3><p>Parquinho e brincadeiras ao ar livre para gastar energia e conhecer o mundo ao redor.</p><small>Parquinho, corrida e brincadeiras em grupo</small></article>
+<article><img src="img/icons/natureza.webp" alt="" width="120" height="120" loading="lazy"><h3>Natureza e Movimento</h3><p>Horta, parquinho e brincadeiras ao ar livre para gastar energia e conhecer o mundo ao redor.</p><small>Horta, parquinho e circuitos</small></article>
 <article><img src="img/icons/letras.webp" alt="" width="120" height="120" loading="lazy"><h3>Primeiras Letras e Números</h3><p>Histórias, rimas e jogos de contagem que preparam a criança para a leitura e a escrita, sem pressa.</p><small>Contação de histórias, letras e números</small></article>
 </div></div></section>
 
@@ -315,9 +315,9 @@ h2{font-size:clamp(1.9rem,3.4vw,2.7rem);font-weight:700;letter-spacing:-.02em}
 <div class="top rv"><div><span class="eyebrow">Galeria</span><h2>Momentos que nos fazem sorrir</h2></div><p>Toque em uma imagem para ampliar. Imagens ilustrativas.</p></div>
 <div class="mos rv">
 <button class="zoom" type="button" data-i="0"><img src="img/galeria-pintura.jpg" alt="Crianças pintando um quadro" width="960" height="720" loading="lazy"><span>Hora da pintura</span></button>
-<button class="zoom" type="button" data-i="2"><img src="img/boas-vindas.jpg" alt="Crianças montando blocos no tapete" width="1100" height="825" loading="lazy"><span>Brincando juntos</span></button>
+<button class="zoom" type="button" data-i="2"><img src="img/galeria-horta.jpg" alt="Crianças regando a horta" width="960" height="720" loading="lazy"><span>Cuidando da horta</span></button>
 <button class="zoom" type="button" data-i="1"><img src="img/galeria-parquinho.jpg" alt="Menina descendo o escorregador" width="960" height="720" loading="lazy"><span>Tarde no parquinho</span></button>
-<button class="zoom" type="button" data-i="5"><img src="img/galeria-festa.jpg" alt="Crianças comemorando no pátio" width="960" height="720" loading="lazy"><span>Festa das cores</span></button>
+<button class="zoom" type="button" data-i="6"><img src="img/galeria-festa.jpg" alt="Crianças comemorando no pátio" width="960" height="720" loading="lazy"><span>Festa das cores</span></button>
 <button class="zoom" type="button" data-i="3"><img src="img/galeria-musica.jpg" alt="Roda de música com instrumentos" width="960" height="720" loading="lazy"><span>Roda de música</span></button>
 <button class="zoom" type="button" data-i="4"><img src="img/galeria-lanche.jpg" alt="Crianças lanchando frutas" width="960" height="720" loading="lazy"><span>Hora do lanche</span></button>
 </div>
@@ -439,7 +439,7 @@ else rv.forEach(function(el){el.classList.add('in')});
 var tabs=$$('[data-tab]');
 tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(o){var on=o===t;o.setAttribute('aria-selected',on?'true':'false');var p=document.getElementById(o.getAttribute('data-tab'));if(p)p.hidden=!on})})});
 /* ampliar fotos */
-var fotos=[['img/galeria-pintura.jpg','Hora da pintura'],['img/galeria-parquinho.jpg','Tarde no parquinho'],['img/boas-vindas.jpg','Brincando juntos'],['img/galeria-musica.jpg','Roda de música'],['img/galeria-lanche.jpg','Hora do lanche'],['img/galeria-festa.jpg','Festa das cores']];
+var fotos=[['img/galeria-pintura.jpg','Hora da pintura'],['img/galeria-parquinho.jpg','Tarde no parquinho'],['img/galeria-horta.jpg','Cuidando da horta'],['img/galeria-musica.jpg','Roda de música'],['img/galeria-lanche.jpg','Hora do lanche'],['img/boas-vindas.jpg','Brincando juntos'],['img/galeria-festa.jpg','Festa das cores']];
 var lb=$('#lb'),li=$('#lb-img'),lc=$('#lb-cap'),cur=0,last=null;
 function show(i){cur=(i+fotos.length)%fotos.length;li.src=fotos[cur][0];li.alt=fotos[cur][1];lc.textContent=fotos[cur][1]}
 function esconde(){lb.hidden=true;if(last)last.focus()}
