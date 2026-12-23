@@ -353,6 +353,18 @@ h2{font-size:clamp(1.9rem,3.4vw,2.7rem);font-weight:700;letter-spacing:-.02em}
 /* ajustes de celular */
 .trio .wrap.wrap{padding:0 max(24px,calc((100% - 1180px)/2))}
 @media(max-width:900px){.trio .wrap.wrap{padding:6px 22px}}
+/* foto em degradê */
+.arch{justify-self:stretch;align-self:stretch;width:auto;min-height:540px}
+.arch::before{display:none}
+.arch>img{position:absolute;inset:-70px 0 0 0;width:100%;height:calc(100% + 70px);aspect-ratio:auto;object-fit:cover;object-position:50% 30%;border-radius:0;
+-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 24%,#000 80%,transparent 100%),linear-gradient(180deg,transparent 0,#000 18%,#000 76%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 24%,#000 80%,transparent 100%),linear-gradient(180deg,transparent 0,#000 18%,#000 76%,transparent 100%);-webkit-mask-composite:source-in;mask-composite:intersect}
+.arch .note{left:0}
+.sobre .duo .zoom{border-radius:16px}
+@media(max-width:900px){.hero .wrap{gap:0}.arch{width:100vw;margin-left:calc(50% - 50vw);min-height:0;aspect-ratio:1/1.08}
+.arch>img{inset:0;height:100%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 20%,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 20%,#000 70%,transparent 100%);-webkit-mask-composite:source-over;mask-composite:add}
+.arch .note{left:18px;bottom:14px}}
+@media(min-width:901px){.arch>img{max-width:none;width:calc(100% + (100vw - min(100vw,1240px))/2 + 64px);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%),linear-gradient(180deg,transparent 0,#000 24%,#000 78%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 34%),linear-gradient(180deg,transparent 0,#000 24%,#000 78%,transparent 100%)}}
+@media(min-width:600px) and (max-width:900px){.arch{aspect-ratio:4/3}}
 </style>
 <footer class="foot"><div class="wrap">
 <a class="brand" href="#inicio"><img src="img/logo-rei-leao-banner.webp" alt="Creche Escola Rei Leão" width="1400" height="323" loading="lazy"></a>

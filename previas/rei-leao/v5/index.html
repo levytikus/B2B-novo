@@ -308,6 +308,16 @@ h2{font-weight:800;color:var(--navy);letter-spacing:-.01em}
 .duv .fim .btn{font-size:.92rem;padding:10px 26px}
 .visita .form .btn{width:auto;align-self:flex-start;justify-self:start;padding:10px 24px}
 .visita .form input{border-radius:8px}
+/* foto em degradê */
+.hero .wrap{position:static}
+.hero .txt{position:relative;z-index:2}
+.hero .foto{position:absolute;top:0;bottom:0;right:0;width:56%;margin:0;padding:0;z-index:0}
+.hero .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;border:0;border-radius:0;box-shadow:none;filter:none;
+-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 38%),linear-gradient(180deg,#000 66%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 38%),linear-gradient(180deg,#000 66%,transparent 100%);-webkit-mask-composite:source-in;mask-composite:intersect}
+.hero::after{display:none}
+@media(max-width:900px){.hero .wrap{position:relative;padding-inline:0}.hero .txt{padding-inline:18px}.hero .foto{position:relative;width:100%;margin:-10px 0 0;aspect-ratio:1/1.14;justify-self:stretch;max-width:none}
+.hero .foto img{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 20%,#000 66%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 20%,#000 66%,transparent 100%);-webkit-mask-composite:source-over;mask-composite:add}}
+@media(min-width:600px) and (max-width:900px){.hero .foto{aspect-ratio:4/3}}
 </style>
 <footer class="foot"><div class="wrap">
 <div class="cols">
