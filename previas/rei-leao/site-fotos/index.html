@@ -330,16 +330,16 @@ h2{font-size:clamp(1.9rem,3.4vw,2.7rem);font-weight:700;letter-spacing:-.02em}
 <section class="sec gal" id="galeria"><div class="wrap">
 <div class="top rv"><div><span class="eyebrow">Galeria</span><h2>Momentos que nos fazem sorrir</h2></div><p>Toque em uma imagem para ampliar. As imagens com crianças são ilustrativas.</p></div>
 <div class="mos rv">
-<button class="zoom" type="button" data-i="0"><img src="img/galeria-pintura.jpg" alt="Crianças pintando um quadro" width="960" height="720" loading="lazy"><span>Hora da pintura</span></button>
+<button class="zoom" type="button" data-i="9"><img src="img/parquinho-real.jpg" alt="Parquinho coberto com escorregadores, casinha e gangorras" width="1280" height="960" loading="lazy"><span>Nosso parquinho</span></button>
+<button class="zoom" type="button" data-i="10"><img src="img/sala-de-aula.jpg" alt="Sala de aula com mesinhas, quadro branco e cantinho da leitura" width="1230" height="922" loading="lazy"><span>Sala de aula</span></button>
 <button class="zoom" type="button" data-i="2"><img src="img/galeria-horta.jpg" alt="Crianças regando a horta" width="960" height="720" loading="lazy"><span>Cuidando da horta</span></button>
-<button class="zoom" type="button" data-i="1"><img src="img/galeria-parquinho.jpg" alt="Menina descendo o escorregador" width="960" height="720" loading="lazy"><span>Tarde no parquinho</span></button>
 <button class="zoom" type="button" data-i="7"><img src="img/fachada-rio-da-prata.jpg" alt="Fachada azul e amarela da unidade Rio da Prata, com bichinhos na parede" width="1130" height="565" loading="lazy"><span>Unidade Rio da Prata, em Bangu</span></button>
 <button class="zoom" type="button" data-i="8"><img src="img/unidade-cairo.jpg" alt="Fachada colorida da unidade da Rua Cairo" width="1200" height="800" loading="lazy" style="object-position:50% 18%"><span>Unidade Rua Cairo, em Senador Camará</span></button>
-<button class="zoom" type="button" data-i="4"><img src="img/galeria-lanche.jpg" alt="Crianças lanchando frutas" width="960" height="720" loading="lazy"><span>Hora do lanche</span></button>
+<button class="zoom" type="button" data-i="0"><img src="img/galeria-pintura.jpg" alt="Crianças pintando um quadro" width="960" height="720" loading="lazy"><span>Hora da pintura</span></button>
 </div>
 <div class="news" id="novidades">
 <article class="rv"><img src="img/galeria-festa.jpg" alt="Crianças comemorando no pátio" width="960" height="720" loading="lazy"><div><small>Durante o ano</small><h3>Festas e apresentações</h3><p>Festa Junina, Semana da Criança, Show de Talentos, Feira de Empreendedorismo e Formatura. As fotos de cada evento estão no nosso Instagram.</p><a class="lk" href="https://www.instagram.com/crecheescolareileao/" target="_blank" rel="noopener">Ver no Instagram <svg viewBox="0 0 16 16" aria-hidden="true"><use href="#arrow"/></svg></a></div></article>
-<article class="rv"><img src="img/unidade-cairo.jpg" alt="Fachada da unidade da Rua Cairo" width="1200" height="800" loading="lazy" style="object-position:22% 50%"><div><small>Matrículas</small><h3>Visite a Rei Leão</h3><p>Conheça as salas, o parquinho e a equipe antes de decidir. As visitas são agendadas pelo WhatsApp, de segunda a sexta.</p><a class="lk" href="https://wa.me/5521971035209?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20visita%20na%20Creche%20Escola%20Rei%20Le%C3%A3o." target="_blank" rel="noopener">Agendar visita <svg viewBox="0 0 16 16" aria-hidden="true"><use href="#arrow"/></svg></a></div></article>
+<article class="rv"><img src="img/parquinho-real-2.jpg" alt="Parquinho da Rei Leão" width="1280" height="910" loading="lazy"><div><small>Matrículas</small><h3>Visite a Rei Leão</h3><p>Conheça as salas, o parquinho e a equipe antes de decidir. As visitas são agendadas pelo WhatsApp, de segunda a sexta.</p><a class="lk" href="https://wa.me/5521971035209?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20visita%20na%20Creche%20Escola%20Rei%20Le%C3%A3o." target="_blank" rel="noopener">Agendar visita <svg viewBox="0 0 16 16" aria-hidden="true"><use href="#arrow"/></svg></a></div></article>
 </div>
 </div></section>
 
@@ -437,7 +437,7 @@ else rv.forEach(function(el){el.classList.add('in')});
 var tabs=$$('[data-tab]');
 tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(o){var on=o===t;o.setAttribute('aria-selected',on?'true':'false');var p=document.getElementById(o.getAttribute('data-tab'));if(p)p.hidden=!on})})});
 /* ampliar fotos */
-var fotos=[['img/galeria-pintura.jpg','Hora da pintura'],['img/galeria-parquinho.jpg','Tarde no parquinho'],['img/galeria-horta.jpg','Cuidando da horta'],['img/galeria-musica.jpg','Roda de música'],['img/galeria-lanche.jpg','Hora do lanche'],['img/boas-vindas.jpg','Brincando juntos'],['img/galeria-festa.jpg','Festa das cores'],['img/fachada-rio-da-prata.jpg','Unidade Rio da Prata, em Bangu'],['img/unidade-cairo.jpg','Unidade Rua Cairo, em Senador Camará']];
+var fotos=[['img/galeria-pintura.jpg','Hora da pintura'],['img/galeria-parquinho.jpg','Tarde no parquinho'],['img/galeria-horta.jpg','Cuidando da horta'],['img/galeria-musica.jpg','Roda de música'],['img/galeria-lanche.jpg','Hora do lanche'],['img/boas-vindas.jpg','Brincando juntos'],['img/galeria-festa.jpg','Festa das cores'],['img/fachada-rio-da-prata.jpg','Unidade Rio da Prata, em Bangu'],['img/unidade-cairo.jpg','Unidade Rua Cairo, em Senador Camará'],['img/parquinho-real.jpg','Nosso parquinho'],['img/sala-de-aula.jpg','Sala de aula']];
 var lb=$('#lb'),li=$('#lb-img'),lc=$('#lb-cap'),cur=0,last=null;
 function show(i){cur=(i+fotos.length)%fotos.length;li.src=fotos[cur][0];li.alt=fotos[cur][1];lc.textContent=fotos[cur][1]}
 function esconde(){lb.hidden=true;if(last)last.focus()}
